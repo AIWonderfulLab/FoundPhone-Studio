@@ -1,5 +1,5 @@
 {
-  "revision": 49,
+  "revision": 50,
   "removeContentIds": {
     "clock": [
       "test-item-clock"
@@ -137,7 +137,7 @@
           "id": "logic-fix-zhewen-013",
           "senderId": "owner",
           "time": "2026-07-26 10:14",
-          "body": "月月已经回北京了"
+          "body": "月月已经走了"
         },
         {
           "id": "logic-fix-zhewen-014",

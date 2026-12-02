@@ -1,5 +1,5 @@
 {
-  "revision": 48,
+  "revision": 49,
   "removeContentIds": {
     "clock": [
       "test-item-clock"
@@ -12,10 +12,235 @@
     {
       "chatId": "chat-zhewen",
       "swapMessagePairs": [
-        ["chat-zhewen-july-56", "chat-zhewen-july-56a"]
+        [
+          "chat-zhewen-july-56",
+          "chat-zhewen-july-56a"
+        ]
       ],
       "removeMessageIds": [
-        "chat-zhewen-july-20a"
+        "chat-zhewen-july-20a",
+        "chat-zhewen-july23-03",
+        "chat-zhewen-july23-04",
+        "chat-zhewen-july23-05",
+        "chat-zhewen-july23-06",
+        "chat-zhewen-july23-07",
+        "chat-zhewen-july23-08",
+        "chat-zhewen-july23-09",
+        "chat-zhewen-july23-10",
+        "chat-zhewen-july23-11",
+        "chat-zhewen-july23-12",
+        "chat-zhewen-july23-13",
+        "chat-zhewen-july23-14",
+        "chat-zhewen-july23-15",
+        "chat-zhewen-july23-16",
+        "chat-zhewen-july23-17",
+        "chat-zhewen-july26-03",
+        "chat-zhewen-july26-04",
+        "chat-zhewen-july26-05",
+        "chat-zhewen-july26-06",
+        "chat-zhewen-july26-07",
+        "chat-zhewen-july26-08",
+        "chat-zhewen-july26-09",
+        "chat-zhewen-july26-10",
+        "chat-zhewen-july26-11",
+        "chat-zhewen-july26-12",
+        "chat-zhewen-july26-13",
+        "chat-zhewen-july-07",
+        "chat-zhewen-july-08",
+        "chat-zhewen-july-09",
+        "chat-zhewen-july-13a",
+        "chat-zhewen-july-13b",
+        "chat-zhewen-july-13c",
+        "chat-zhewen-july-13c2",
+        "chat-zhewen-july-13d",
+        "chat-zhewen-july-13d2",
+        "chat-zhewen-july-13e",
+        "chat-zhewen-july-13f"
+      ],
+      "messages": [
+        {
+          "id": "logic-fix-zhewen-001",
+          "senderId": "owner",
+          "time": "2026-07-23 22:33",
+          "body": "我刚跟月月说了网易云被翻出来的事"
+        },
+        {
+          "id": "logic-fix-zhewen-002",
+          "senderId": "zhewen",
+          "time": "2026-07-23 22:34",
+          "body": "她怎么说"
+        },
+        {
+          "id": "logic-fix-zhewen-003",
+          "senderId": "owner",
+          "time": "2026-07-23 22:35",
+          "body": "我第一时间就解释了"
+        },
+        {
+          "id": "logic-fix-zhewen-004",
+          "senderId": "owner",
+          "time": "2026-07-23 22:35",
+          "body": "说是以前合作过的人 都是之前留下来的记录"
+        },
+        {
+          "id": "logic-fix-zhewen-005",
+          "senderId": "owner",
+          "time": "2026-07-23 22:36",
+          "body": "但她只让我注意信息安全"
+        },
+        {
+          "id": "logic-fix-zhewen-006",
+          "senderId": "owner",
+          "time": "2026-07-23 22:36",
+          "body": "也没再问别的"
+        },
+        {
+          "id": "logic-fix-zhewen-007",
+          "senderId": "zhewen",
+          "time": "2026-07-23 22:37",
+          "body": "她可能不想在微信上聊"
+        },
+        {
+          "id": "logic-fix-zhewen-008",
+          "senderId": "owner",
+          "time": "2026-07-23 22:38",
+          "body": "嗯 过两天正好都去长沙"
+        },
+        {
+          "id": "logic-fix-zhewen-009",
+          "senderId": "owner",
+          "time": "2026-07-23 22:38",
+          "body": "有什么事当面说清楚更好"
+        },
+        {
+          "id": "logic-fix-zhewen-010",
+          "senderId": "zhewen",
+          "time": "2026-07-23 22:39",
+          "body": "那就见面再说"
+        },
+        {
+          "id": "logic-fix-zhewen-011",
+          "senderId": "owner",
+          "time": "2026-07-23 22:40",
+          "body": "嗯"
+        },
+        {
+          "id": "logic-fix-zhewen-012",
+          "senderId": "owner",
+          "time": "2026-07-26 10:14",
+          "body": "我到长沙了",
+          "meta": {
+            "showTimestamp": "true"
+          }
+        },
+        {
+          "id": "logic-fix-zhewen-013",
+          "senderId": "owner",
+          "time": "2026-07-26 10:14",
+          "body": "月月已经回北京了"
+        },
+        {
+          "id": "logic-fix-zhewen-014",
+          "senderId": "zhewen",
+          "time": "2026-07-26 10:15",
+          "body": "你们没碰上吗"
+        },
+        {
+          "id": "logic-fix-zhewen-015",
+          "senderId": "owner",
+          "time": "2026-07-26 10:16",
+          "body": "嗯 她录完要赶回去陪妹妹过生日"
+        },
+        {
+          "id": "logic-fix-zhewen-016",
+          "senderId": "zhewen",
+          "time": "2026-07-26 10:17",
+          "body": "那确实赶不上"
+        },
+        {
+          "id": "logic-fix-zhewen-017",
+          "senderId": "owner",
+          "time": "2026-07-26 10:18",
+          "body": "我本来还想见面再和她聊聊网易云的事"
+        },
+        {
+          "id": "logic-fix-zhewen-018",
+          "senderId": "zhewen",
+          "time": "2026-07-26 10:19",
+          "body": "她还是没说介不介意吗"
+        },
+        {
+          "id": "logic-fix-zhewen-019",
+          "senderId": "owner",
+          "time": "2026-07-26 10:19",
+          "body": "没有"
+        },
+        {
+          "id": "logic-fix-zhewen-020",
+          "senderId": "owner",
+          "time": "2026-07-27 23:37",
+          "body": "我问她是不是朋友约她一起去的"
+        },
+        {
+          "id": "logic-fix-zhewen-021",
+          "senderId": "zhewen",
+          "time": "2026-07-27 23:38",
+          "body": "她没回答？"
+        },
+        {
+          "id": "logic-fix-zhewen-022",
+          "senderId": "owner",
+          "time": "2026-07-27 23:38",
+          "body": "嗯 只说是临时过去几天"
+        },
+        {
+          "id": "logic-fix-zhewen-023",
+          "senderId": "owner",
+          "time": "2026-07-27 23:41",
+          "body": "前两天她说赶着回去陪妹妹"
+        },
+        {
+          "id": "logic-fix-zhewen-024",
+          "senderId": "owner",
+          "time": "2026-07-27 23:41",
+          "body": "结果今天突然去了韩国"
+        },
+        {
+          "id": "logic-fix-zhewen-025",
+          "senderId": "owner",
+          "time": "2026-07-27 23:41",
+          "body": "连和谁一起都不愿意告诉我"
+        },
+        {
+          "id": "logic-fix-zhewen-026",
+          "senderId": "zhewen",
+          "time": "2026-07-27 23:42",
+          "body": "那她现在这样 应该还是介意"
+        },
+        {
+          "id": "logic-fix-zhewen-027",
+          "senderId": "owner",
+          "time": "2026-07-27 23:42",
+          "body": "嗯 我那天还以为她不接这个话"
+        },
+        {
+          "id": "logic-fix-zhewen-028",
+          "senderId": "owner",
+          "time": "2026-07-27 23:42",
+          "body": "是想等见面再说"
+        },
+        {
+          "id": "logic-fix-zhewen-029",
+          "senderId": "owner",
+          "time": "2026-07-27 23:43",
+          "body": "现在看是我想错了"
+        },
+        {
+          "id": "logic-fix-zhewen-030",
+          "senderId": "owner",
+          "time": "2026-07-27 23:43",
+          "body": "可这两天看样子她是介意的"
+        }
       ]
     },
     {
@@ -91,6 +316,243 @@
           "id": "chat-ding-july-12",
           "senderId": "owner",
           "time": "2026-07-27 19:36",
+          "body": "好"
+        }
+      ]
+    },
+    {
+      "chatId": "chat-baby-moon",
+      "removeMessageIds": [
+        "chat-moon-july-011",
+        "chat-moon-july-035",
+        "chat-moon-july-039",
+        "chat-moon-july-040",
+        "chat-moon-july-041",
+        "chat-moon-july-042",
+        "chat-moon-july-044",
+        "chat-moon-july-rewrite-001",
+        "chat-moon-july-rewrite-002",
+        "chat-moon-july-rewrite-003",
+        "chat-moon-july-rewrite-004",
+        "chat-moon-july-rewrite-005",
+        "chat-moon-july-rewrite-006",
+        "chat-moon-july-rewrite-007",
+        "chat-moon-july-rewrite-008",
+        "chat-moon-july-rewrite-009",
+        "chat-moon-july-rewrite-010",
+        "chat-moon-july-rewrite-011",
+        "chat-moon-july-rewrite-012",
+        "chat-moon-july-rewrite-013",
+        "chat-moon-july-rewrite-014",
+        "chat-moon-july-rewrite-015",
+        "chat-moon-july-rewrite-016",
+        "chat-moon-july-rewrite-108",
+        "chat-moon-july-rewrite-238",
+        "chat-moon-july-rewrite-239",
+        "chat-moon-july-rewrite-240",
+        "chat-moon-july-rewrite-241",
+        "chat-moon-july-rewrite-242"
+      ],
+      "messages": [
+        {
+          "id": "logic-fix-moon-001",
+          "senderId": "owner",
+          "time": "2026-07-23 21:31",
+          "body": "是以前合作过的人 都是之前留下来的记录"
+        },
+        {
+          "id": "logic-fix-moon-002",
+          "senderId": "baby-moon",
+          "time": "2026-07-23 22:20",
+          "body": "我录制前和阿姨碰个面 给阿姨说一下注意事项"
+        },
+        {
+          "id": "logic-fix-moon-003",
+          "senderId": "baby-moon",
+          "time": "2026-07-23 22:20",
+          "body": "我打个手势就代表让阿姨注意 我来替阿姨说"
+        },
+        {
+          "id": "logic-fix-moon-004",
+          "senderId": "owner",
+          "time": "2026-07-23 22:21",
+          "body": "那你不和我们一起吃饭吗"
+        },
+        {
+          "id": "logic-fix-moon-005",
+          "senderId": "baby-moon",
+          "time": "2026-07-23 22:21",
+          "body": "那天我妹生日"
+        },
+        {
+          "id": "logic-fix-moon-006",
+          "senderId": "baby-moon",
+          "time": "2026-07-23 22:21",
+          "body": "录完我得赶回去陪她"
+        },
+        {
+          "id": "logic-fix-moon-007",
+          "senderId": "owner",
+          "time": "2026-07-23 22:22",
+          "body": "你妹妹不是在外地吗",
+          "meta": {
+            "recalled": "true"
+          }
+        },
+        {
+          "id": "logic-fix-moon-008",
+          "senderId": "baby-moon",
+          "time": "2026-07-23 22:22",
+          "body": "她正好回来了"
+        },
+        {
+          "id": "logic-fix-moon-009",
+          "senderId": "owner",
+          "time": "2026-07-23 22:23",
+          "body": "好吧 那你录完别太赶"
+        },
+        {
+          "id": "logic-fix-moon-010",
+          "senderId": "baby-moon",
+          "time": "2026-07-26 14:00",
+          "body": "嗯嗯 我也到北京了"
+        },
+        {
+          "id": "logic-fix-moon-011",
+          "senderId": "owner",
+          "time": "2026-07-27 19:11",
+          "body": "是朋友约你一起去的吗"
+        },
+        {
+          "id": "logic-fix-moon-012",
+          "senderId": "owner",
+          "time": "2026-07-27 20:10",
+          "body": "月月 关于网易云你有什么问题吗",
+          "meta": {
+            "showTimestamp": "true"
+          }
+        },
+        {
+          "id": "logic-fix-moon-013",
+          "senderId": "owner",
+          "time": "2026-07-27 20:10",
+          "body": "或者说你介意吗"
+        },
+        {
+          "id": "logic-fix-moon-014",
+          "senderId": "owner",
+          "time": "2026-07-27 20:10",
+          "body": "我不是在质问你 我只是不想我们之间有误会"
+        },
+        {
+          "id": "logic-fix-moon-015",
+          "senderId": "baby-moon",
+          "time": "2026-07-27 20:11",
+          "body": "没有呀"
+        },
+        {
+          "id": "logic-fix-moon-016",
+          "senderId": "baby-moon",
+          "time": "2026-07-27 20:11",
+          "body": "你想多了"
+        },
+        {
+          "id": "logic-fix-moon-017",
+          "senderId": "owner",
+          "time": "2026-07-27 20:12",
+          "body": "可是你这两天都没怎么跟我说话"
+        },
+        {
+          "id": "logic-fix-moon-018",
+          "senderId": "baby-moon",
+          "time": "2026-07-27 20:13",
+          "body": "最近有点忙"
+        },
+        {
+          "id": "logic-fix-moon-019",
+          "senderId": "owner",
+          "time": "2026-07-27 20:13",
+          "body": "嗯 我知道"
+        },
+        {
+          "id": "logic-fix-moon-020",
+          "senderId": "owner",
+          "time": "2026-07-27 20:13",
+          "body": "我只是想问问你"
+        },
+        {
+          "id": "logic-fix-moon-021",
+          "senderId": "baby-moon",
+          "time": "2026-07-27 20:14",
+          "body": "没什么好问的"
+        },
+        {
+          "id": "logic-fix-moon-022",
+          "senderId": "baby-moon",
+          "time": "2026-07-27 20:14",
+          "body": "你不是还在录吗"
+        },
+        {
+          "id": "logic-fix-moon-023",
+          "senderId": "owner",
+          "time": "2026-07-27 20:15",
+          "body": "现在在休息"
+        },
+        {
+          "id": "logic-fix-moon-024",
+          "senderId": "owner",
+          "time": "2026-07-27 20:15",
+          "body": "可以说一会儿"
+        },
+        {
+          "id": "logic-fix-moon-025",
+          "senderId": "baby-moon",
+          "time": "2026-07-27 20:16",
+          "body": "不用"
+        },
+        {
+          "id": "logic-fix-moon-026",
+          "senderId": "baby-moon",
+          "time": "2026-07-27 20:16",
+          "body": "你忙吧"
+        },
+        {
+          "id": "logic-fix-moon-027",
+          "senderId": "owner",
+          "time": "2026-07-28 20:01",
+          "body": "前几天我说他是以前合作过的人",
+          "meta": {
+            "showTimestamp": "true"
+          }
+        },
+        {
+          "id": "logic-fix-moon-028",
+          "senderId": "owner",
+          "time": "2026-07-28 20:31",
+          "body": "那上次说的那顿饭"
+        },
+        {
+          "id": "logic-fix-moon-029",
+          "senderId": "owner",
+          "time": "2026-07-28 20:31",
+          "body": "回来以后还约吗"
+        },
+        {
+          "id": "logic-fix-moon-030",
+          "senderId": "baby-moon",
+          "time": "2026-07-28 20:31",
+          "body": "你不是一直惦记着吗"
+        },
+        {
+          "id": "logic-fix-moon-031",
+          "senderId": "owner",
+          "time": "2026-07-28 20:31",
+          "body": "所以你请我"
+        },
+        {
+          "id": "logic-fix-moon-032",
+          "senderId": "baby-moon",
+          "time": "2026-07-28 20:31",
           "body": "好"
         }
       ]

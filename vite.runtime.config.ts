@@ -22,7 +22,7 @@ export default defineConfig(({ command }) => ({
         clientsClaim: true,
         skipWaiting: true,
         importScripts: ["./refresh-windows.js"],
-        globPatterns: ["**/*.{js,css,html,svg,json,txt,png,jpg}"],
+        globPatterns: ["**/*.{js,css,html,svg,json,txt,png,jpg,jpeg,webp}"],
         maximumFileSizeToCacheInBytes: 24000000,
       },
     }),

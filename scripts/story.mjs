@@ -153,6 +153,10 @@ try {
     );
   } else if (mode === "build") {
     await mkdir("public", { recursive: true });
+    const { packChatAvatars } = await server.ssrLoadModule(
+      "/src/runtime/chatAvatars.ts",
+    );
+    packChatAvatars(work.data.wechat ?? []);
     await writeFile("public/work.json", JSON.stringify(work) + "\n");
     const blank = compileStory(
       JSON.parse(await readFile("stories/blank/story.json", "utf8")),

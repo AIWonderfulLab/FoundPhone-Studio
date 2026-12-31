@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Phone } from "../Phone";
 import { validateWork, type Work } from "../schema";
+import { restoreChatAvatars } from "./chatAvatars";
 import "../styles.css";
 import "./player.css";
 function StoryPlayer() {
@@ -23,6 +24,7 @@ function StoryPlayer() {
       })
       .then((x) => {
         const w = validateWork(x);
+        restoreChatAvatars(w.data.wechat ?? []);
         document.title = w.title;
         setWork(w);
       })

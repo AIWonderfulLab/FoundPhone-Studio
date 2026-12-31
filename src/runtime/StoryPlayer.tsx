@@ -1,3 +1,4 @@
+import "./checkUpdates";
 import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Phone } from "../Phone";

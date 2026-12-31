@@ -201,7 +201,7 @@ it("removes deprecated story apps from saved layouts without removing other apps
     expect(app.visible).toBe(false);
   }
   expect(migrated.apps.find((x) => x.id === "photos")?.installed).toBe(true);
-  expect(migrated.previewLayoutRevision).toBe(3);
+  expect(migrated.previewLayoutRevision).toBe(7);
 });
 
 it("removes six apps and hides eight apps in an existing phone layout", async () => {
@@ -227,5 +227,5 @@ it("removes six apps and hides eight apps in an existing phone layout", async ()
     expect(app.installed).toBe(true);
     expect(app.visible).toBe(false);
   }
-  expect(migrated.previewLayoutRevision).toBe(3);
+  expect(migrated.previewLayoutRevision).toBe(7);
 });

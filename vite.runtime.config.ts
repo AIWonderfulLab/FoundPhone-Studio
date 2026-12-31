@@ -20,6 +20,8 @@ export default defineConfig(({ command }) => ({
       },
       workbox: {
         clientsClaim: true,
+        skipWaiting: true,
+        importScripts: ["./refresh-windows.js"],
         globPatterns: ["**/*.{js,css,html,svg,json,txt,png,jpg}"],
         maximumFileSizeToCacheInBytes: 24000000,
       },

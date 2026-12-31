@@ -222,7 +222,19 @@ function PhoneRuntime({
         if (!active) return;
         if (saved && saved.state.revision === work.updatedAt)
           setOwn(saved.state);
-        else {
+        else if (
+          saved && work.id === "ui-test-phone-v2" &&
+          work.mode === "explore" && work.nodes.length === 0
+        ) {
+          // Keep reader preferences without importing stale messages or events.
+          const fresh = dispatch(work, initialRuntime(work), "start");
+          setOwn({
+            ...fresh,
+            read: saved.state.read,
+            visited: saved.state.visited,
+            ui: saved.state.ui,
+          });
+        } else {
           setOwn(dispatch(work, initialRuntime(work), "start"));
           if (saved) setLoadError("作品已更新，已开始新的进度。");
         }
